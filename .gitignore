@@ -1,0 +1,21 @@
+# Profilul browserului (conține sesiunea de login Freshful - NU publica!)
+browser-profil/
+
+# Rezultate personale
+rapoarte/
+liste/*
+!liste/.gitkeep
+frigider-poze/*
+!frigider-poze/.gitkeep
+
+# Setări locale Claude Code
+.claude/settings.local.json
+
+# Diverse
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Loguri si capturi Playwright
+.playwright-mcp/
